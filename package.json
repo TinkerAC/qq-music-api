@@ -15,7 +15,9 @@
     "build:local-images": "node ./scripts/build-images.js local",
     "build:remote-images": "node ./scripts/build-images.js remote",
     "build:images": "npm run build:local-images && npm run build:remote-images",
-    "run:images": "docker run -d --name qq-music-api -p 3200:3200 qq-music-api "
+    "run:images": "docker run -d --name qq-music-api -p 3200:3200 qq-music-api ",
+    "deploy": "wrangler deploy",
+    "preview": "wrangler dev"
   },
   "repository": {
     "type": "git",
@@ -74,7 +76,8 @@
     "husky": "^4.2.5",
     "lint-staged": "^10.2.11",
     "nodemon": "^2.0.4",
-    "prettier": "^2.0.5"
+    "prettier": "^2.0.5",
+    "wrangler": "^4.70.0"
   },
   "engines": {
     "node": ">=7.6.0"
